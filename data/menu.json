@@ -1,0 +1,110 @@
+[
+  {
+    "id": "espresso",
+    "category": "drinks",
+    "name": "Эспрессо",
+    "price": 190,
+    "size": "40 мл",
+    "description": "Плотный, сладкий, с нотами шоколада и фундука.",
+    "image": "https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "flat-white",
+    "category": "drinks",
+    "name": "Флэт уайт",
+    "price": 290,
+    "size": "200 мл",
+    "description": "Двойной эспрессо и молоко с тонкой шелковистой пеной.",
+    "image": "https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "filter",
+    "category": "drinks",
+    "name": "Фильтр-кофе",
+    "price": 250,
+    "size": "250 мл",
+    "description": "Чистый вкус, легкая текстура. Зерно меняем по сезону.",
+    "image": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "matcha",
+    "category": "drinks",
+    "name": "Матча-латте",
+    "price": 340,
+    "size": "250 мл",
+    "description": "Зеленый чай матча с мягким молоком. Без сиропа.",
+    "image": "https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "croissant",
+    "category": "desserts",
+    "name": "Круассан",
+    "price": 240,
+    "size": "80 г",
+    "description": "Хрустящие слои, сливочное масло и ничего лишнего.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "cheesecake",
+    "category": "desserts",
+    "name": "Чизкейк",
+    "price": 390,
+    "size": "140 г",
+    "description": "Нежный сливочный сыр и карамельная корочка.",
+    "image": "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "cinnamon-roll",
+    "category": "desserts",
+    "name": "Булочка с корицей",
+    "price": 280,
+    "size": "110 г",
+    "description": "Мягкое тесто, корица и тонкий слой сливочной глазури.",
+    "image": "https://images.unsplash.com/photo-1509365465985-25d11c17e812?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "brownie",
+    "category": "desserts",
+    "name": "Брауни",
+    "price": 260,
+    "size": "90 г",
+    "description": "Темный шоколад, влажная середина и щепотка соли.",
+    "image": "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "avocado-toast",
+    "category": "breakfast",
+    "name": "Тост с авокадо",
+    "price": 490,
+    "size": "220 г",
+    "description": "Хлеб на закваске, авокадо, яйцо и свежая зелень.",
+    "image": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "pancakes",
+    "category": "breakfast",
+    "name": "Панкейки",
+    "price": 420,
+    "size": "200 г",
+    "description": "Теплые панкейки с ягодами и кленовым сиропом.",
+    "image": "https://images.unsplash.com/photo-1528207776546-365bb710ee93?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "granola",
+    "category": "breakfast",
+    "name": "Гранола с йогуртом",
+    "price": 360,
+    "size": "240 г",
+    "description": "Хрустящие злаки, густой йогурт и сезонные ягоды.",
+    "image": "https://images.unsplash.com/photo-1517673400267-0251440c45dc?auto=format&fit=crop&w=700&q=85"
+  },
+  {
+    "id": "scramble",
+    "category": "breakfast",
+    "name": "Скрэмбл на тосте",
+    "price": 450,
+    "size": "230 г",
+    "description": "Нежные яйца, поджаренный хлеб и сливочное масло.",
+    "image": "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=700&q=85"
+  }
+]
